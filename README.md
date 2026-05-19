@@ -164,6 +164,7 @@ Five showcase notebooks demonstrate advanced analytics on this dataset:
 | [`03_goalie_advanced_analytics.ipynb`](notebooks/03_goalie_advanced_analytics.ipynb) | Goaltender GSAx rankings, high-danger saves, rebound control, career profiles |
 | [`04_team_line_analytics.ipynb`](notebooks/04_team_line_analytics.ipynb) | Team possession (Corsi/Fenwick), special teams, home-ice advantage, line chemistry |
 | [`05_stanley_cup_forecast_2025.ipynb`](notebooks/05_stanley_cup_forecast_2025.ipynb) | **Stanley Cup 2025 prediction** — ML model trained on 17 seasons of champion DNA |
+| [`06_playoff_bracket_forecast_2025.ipynb`](notebooks/06_playoff_bracket_forecast_2025.ipynb) | **Live bracket forecast** — Monte Carlo simulation of remaining playoff series |
 
 ## Documentation
 
