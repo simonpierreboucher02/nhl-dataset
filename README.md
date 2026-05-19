@@ -165,6 +165,7 @@ Five showcase notebooks demonstrate advanced analytics on this dataset:
 | [`04_team_line_analytics.ipynb`](notebooks/04_team_line_analytics.ipynb) | Team possession (Corsi/Fenwick), special teams, home-ice advantage, line chemistry |
 | [`05_stanley_cup_forecast_2025.ipynb`](notebooks/05_stanley_cup_forecast_2025.ipynb) | **Stanley Cup 2025 prediction** — ML model trained on 17 seasons of champion DNA |
 | [`06_playoff_bracket_forecast_2025.ipynb`](notebooks/06_playoff_bracket_forecast_2025.ipynb) | **Live bracket forecast** — Monte Carlo simulation of remaining playoff series |
+| [`07_deep_learning_playoff_forecast.ipynb`](notebooks/07_deep_learning_playoff_forecast.ipynb) | **Deep learning forecast** — PyTorch MLP + Siamese + GB ensemble with uncertainty |
 
 ## Documentation
 
