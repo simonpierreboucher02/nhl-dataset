@@ -155,7 +155,7 @@ df <- dbGetQuery(con, "SELECT * FROM players LIMIT 10")
 
 ## Analysis Notebooks
 
-Four showcase notebooks demonstrate advanced analytics on this dataset:
+Five showcase notebooks demonstrate advanced analytics on this dataset:
 
 | Notebook | Description |
 |----------|-------------|
@@ -163,6 +163,7 @@ Four showcase notebooks demonstrate advanced analytics on this dataset:
 | [`02_shot_map_analytics.ipynb`](notebooks/02_shot_map_analytics.ipynb) | Shot location heatmaps, danger zones, shot type effectiveness, rebounds & rush analysis |
 | [`03_goalie_advanced_analytics.ipynb`](notebooks/03_goalie_advanced_analytics.ipynb) | Goaltender GSAx rankings, high-danger saves, rebound control, career profiles |
 | [`04_team_line_analytics.ipynb`](notebooks/04_team_line_analytics.ipynb) | Team possession (Corsi/Fenwick), special teams, home-ice advantage, line chemistry |
+| [`05_stanley_cup_forecast_2025.ipynb`](notebooks/05_stanley_cup_forecast_2025.ipynb) | **Stanley Cup 2025 prediction** — ML model trained on 17 seasons of champion DNA |
 
 ## Documentation
 
