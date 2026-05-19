@@ -153,6 +153,17 @@ df <- dbGetQuery(con, "SELECT * FROM players LIMIT 10")
 | `4on5` | Penalty kill |
 | `other` | Other (4on4, 3on3, etc.) |
 
+## Analysis Notebooks
+
+Four showcase notebooks demonstrate advanced analytics on this dataset:
+
+| Notebook | Description |
+|----------|-------------|
+| [`01_skater_xgoals_analysis.ipynb`](notebooks/01_skater_xgoals_analysis.ipynb) | Skater xG analysis — overperformers, positional trends, elite player profiles |
+| [`02_shot_map_analytics.ipynb`](notebooks/02_shot_map_analytics.ipynb) | Shot location heatmaps, danger zones, shot type effectiveness, rebounds & rush analysis |
+| [`03_goalie_advanced_analytics.ipynb`](notebooks/03_goalie_advanced_analytics.ipynb) | Goaltender GSAx rankings, high-danger saves, rebound control, career profiles |
+| [`04_team_line_analytics.ipynb`](notebooks/04_team_line_analytics.ipynb) | Team possession (Corsi/Fenwick), special teams, home-ice advantage, line chemistry |
+
 ## Documentation
 
 See [NHL_DATABASE_DOCUMENTATION.md](NHL_DATABASE_DOCUMENTATION.md) for the full documentation including:
